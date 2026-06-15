@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monster (2004) - Episode List</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+h1{
+    text-align:center;
+}
+.episode{
+    background:#222;
+    padding:12px;
+    margin:6px 0;
+    border-radius:8px;
+    cursor:pointer;
+}
+.episode:hover{
+    background:#333;
+}
+#prank{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:black;
+    color:white;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+.box{
+    max-width:700px;
+}
+button{
+    padding:12px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+.progress{
+    font-size:24px;
+    margin:15px 0;
+}
+</style>
+</head>
+<body><h1>Monster (2004) - 74 Episodes</h1><div id="episodes"></div><div id="prank">
+    <div class="box">
+        <h1>🚨 MONSTER ACCESS BLOCKED 🚨</h1>    <h2>😂 আলামিন বাইঞ্চোদ!</h2>
+
+    <p>১.৫ কেজি আম দিয়ে যা, তারপর সিরিজ নিয়ে যা।</p>
+
+    <p><b>Monster-এর ৭৪টা এপিসোড ফ্রি না! 🥭</b></p>
+
+    <p>Current Balance: ০ কেজি আম</p>
+    <p>Required Balance: ১.৫ কেজি আম</p>
+
+    <div class="progress">
+        Progress: 0% █░░░░░░░░░
+    </div>
+
+    <p>Episode Access: 🔒 LOCKED</p>
+
+    <button onclick="verifyMango()">
+        🥭 আম জমা দিয়েছি
+    </button>
+</div>
+
+</div><script>
+const container = document.getElementById("episodes");
+
+for(let i=1;i<=74;i++){
+    const ep=document.createElement("div");
+    ep.className="episode";
+    ep.innerText="Episode " + i;
+    ep.onclick=()=>{
+        document.getElementById("prank").style.display="flex";
+    };
+    container.appendChild(ep);
+}
+
+function verifyMango(){
+    alert("❌ মিথ্যা তথ্য প্রদান করায় আপনার আম যাচাই ব্যর্থ হয়েছে। 😆");
+}
+</script></body>
+</html>
